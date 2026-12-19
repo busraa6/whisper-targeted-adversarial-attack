@@ -109,7 +109,9 @@ def main():
                     "linf": round(float(np.abs(d).max()), 5),
                     "transfer_success": A.normalize(small[i]) == A.normalize(target),
                     "transfer_wer_to_reference": round(A.wer(ref_text, small[i]), 4),
-                    "transcript": base[i], "transfer_transcript": small[i], "reference": ref_text,
+                    # What was said, what each model heard on the original audio, and on the adversarial audio.
+                    "reference": ref_text, "original_transcript": clean_base[i], "transcript": base[i],
+                    "transfer_original_transcript": clean_small[i], "transfer_transcript": small[i],
                 })
                 if i < keep:
                     A.save_wav16(out / "audio" / f"{uid}_{tname}_eps{eps}.flac", adv)
