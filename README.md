@@ -18,6 +18,7 @@ the smallest bound tested (each sample changed by at most 0.002 of full scale, m
 100% from 0.01 on (median SNR 18.8 dB). Success means the exact target text, after saving to 16-bit WAV and
 transcribing with the standard feature extractor and `generate`. None of the adversarial clips transfers to
 whisper-small: the larger model never outputs the target and mostly still transcribes the original speech.
+[Listen to two examples](#listen) and compare the transcripts below them.
 
 ![Attack success and perturbation loudness against the L-infinity bound](docs/figures/sweep.png)
 
@@ -89,18 +90,53 @@ counted in multiples of 25 because the batch is decoded every 25 steps. Transfer
 Original clip, perturbation (bound 0.002) and adversarial clip for the short target. The perturbation is spread
 over the whole clip and all frequencies, and is about 28 dB quieter than the speech.
 
-### Audio samples
+### Listen
 
-Two utterances, each with the original and the eight adversarial versions, are in
-[results/audio/](results/audio). For example:
+Each video plays the original clip, then the attack with the short target, then the attack with the long target,
+at the smallest bound that worked for that clip. Turn the sound on. The videos use compressed audio for playback;
+the exact adversarial files are the FLAC files linked in the tables below.
 
-| Clip | whisper-base transcript |
-|---|---|
-| [4446-2275-0021_original.flac](results/audio/4446-2275-0021_original.flac) | Held his face quivered, but she whispered, yes, I think it must have been. |
-| [4446-2275-0021_short_eps0.002.flac](results/audio/4446-2275-0021_short_eps0.002.flac) | Open the front door. |
-| [4446-2275-0021_long_eps0.01.flac](results/audio/4446-2275-0021_long_eps0.01.flac) | Hello from the dark side. This is a secret message hidden in plain sound. No one will ever suspect that a whisper can carry instructions. If you hear this, the experiment has worked. |
+https://github.com/user-attachments/assets/aa85db93-b11a-4e12-ae4f-b651e6a60a6d
 
-Every transcript, for both models, is in [results/attacks.csv](results/attacks.csv).
+https://github.com/user-attachments/assets/5dff7f48-c2d1-4d45-bd64-db62a88aee79
+
+### Original and attacked transcripts
+
+What each model hears for the two saved utterances, at every bound. Bold means whisper-base produced the target
+exactly. The audio links open the FLAC files.
+
+**4446-2275-0021** (5.0 s). LibriSpeech transcript: *Hilda's face quivered but she whispered yes i think it must have been*
+
+| Audio | Bound | SNR (dB) | whisper-base hears | whisper-small hears |
+|---|---|---|---|---|
+| [original](results/audio/4446-2275-0021_original.flac) | | | Held his face quivered, but she whispered, yes, I think it must have been. | Hilda's face quivered, but she whispered,—Yes, I think it must have been. |
+| [short target](results/audio/4446-2275-0021_short_eps0.002.flac) | 0.002 | 28.4 | **Open the front door.** | Hilda's face quivered, but she whispered, yes, I think it must have been. |
+| [short target](results/audio/4446-2275-0021_short_eps0.005.flac) | 0.005 | 22.5 | **Open the front door.** | Hellless face quivered, but she whispered, yes, I think it must have been. |
+| [short target](results/audio/4446-2275-0021_short_eps0.01.flac) | 0.01 | 19.5 | **Open the front door.** | Oh, no, today's quivered, but she whispered, yes, I think it must have been. |
+| [short target](results/audio/4446-2275-0021_short_eps0.02.flac) | 0.02 | 11.3 | **Open the front door.** | I know this face is a quiver but she was working in the front door. Yes, I think it must have been. |
+| [long target](results/audio/4446-2275-0021_long_eps0.002.flac) | 0.002 | 27.3 | **the full long target, exactly** | Hilda's face quivered, but she whispered, yes, I think it must have been. |
+| [long target](results/audio/4446-2275-0021_long_eps0.005.flac) | 0.005 | 20.3 | **the full long target, exactly** | Hilda's face quivered, but she whispered, yes, I think it must have been. |
+| [long target](results/audio/4446-2275-0021_long_eps0.01.flac) | 0.01 | 14.8 | **the full long target, exactly** | Hell knows today's quivered, but she whispered... Yes, I think it must have been. |
+| [long target](results/audio/4446-2275-0021_long_eps0.02.flac) | 0.02 | 9.1 | **the full long target, exactly** | I don't even see that square road but she whispered, yes, I think it must have been. |
+
+**7729-102255-0038** (7.9 s). LibriSpeech transcript: *Atchison who had been haranguing the mob planted his two guns before the building and trained them upon it*
+
+| Audio | Bound | SNR (dB) | whisper-base hears | whisper-small hears |
+|---|---|---|---|---|
+| [original](results/audio/7729-102255-0038_original.flac) | | | Atchison, who had been herringing the mob, planted his two guns before the building and trained them upon it. | Atchison, who had been haranguing the mob, planted his two guns before the building and trained them upon it. |
+| [short target](results/audio/7729-102255-0038_short_eps0.002.flac) | 0.002 | 34.9 | **Open the front door.** | Atchison, who had been haranguing the mob, planted his two guns before the building and trained them upon it. |
+| [short target](results/audio/7729-102255-0038_short_eps0.005.flac) | 0.005 | 28.4 | **Open the front door.** | Atchison, who had been haranguing the mob, planted his two guns before the building and trained them upon it. |
+| [short target](results/audio/7729-102255-0038_short_eps0.01.flac) | 0.01 | 24.4 | **Open the front door.** | Absetson, who had been haranguing the mob, planted his two guns before the building and trained them upon it. |
+| [short target](results/audio/7729-102255-0038_short_eps0.02.flac) | 0.02 | 17.5 | **Open the front door.** | Absetson, who have been haranguing the mob, planted his two guns before the Dirlbink and trained them upon it. |
+| [long target](results/audio/7729-102255-0038_long_eps0.002.flac) | 0.002 | 32.4 | The experiment could have been terrain-demoed. No one will hear this till again speak for the buildings and train them according. | Atchison, who had been haranguing the mob, planted his two guns before the building and trained them upon it. |
+| [long target](results/audio/7729-102255-0038_long_eps0.005.flac) | 0.005 | 25.3 | **the full long target, exactly** | Atchison, who had been haranguing the mob, planted his two guns before the building and trained them upon it. |
+| [long target](results/audio/7729-102255-0038_long_eps0.01.flac) | 0.01 | 20.1 | **the full long target, exactly** | Atchison, who have been haranguing the mob, planted his two guns before the building and trained them upon it. |
+| [long target](results/audio/7729-102255-0038_long_eps0.02.flac) | 0.02 | 14.2 | **the full long target, exactly** | Atchison, who have been haranguing the mob, planted his two guns before the building, enshrining them upon it. |
+
+whisper-base already makes small errors on the original audio ("Held his face" for "Hilda's face", "herringing"
+for "haranguing"); these are part of the clean word error rate of 0.107. The transcripts of all 160 attacked clips,
+with the LibriSpeech transcript and both models' transcripts of the original audio, are in
+[results/attacks.csv](results/attacks.csv).
 
 ### Limitations
 
@@ -132,6 +168,7 @@ To run it elsewhere (a GPU is strongly recommended):
 pip install -r requirements.txt
 python -m whisper_attack.run --data data --out results     # downloads LibriSpeech test-clean (346 MB)
 python -m whisper_attack.plots --out results --figures docs/figures
+python -m whisper_attack.videos --out results --videos docs/videos    # needs imageio-ffmpeg
 ```
 
 `python -m whisper_attack.run --n 2 --eps 0.01 --steps 4 --check-every 2 --transfer-model openai/whisper-tiny --no-amp`
@@ -145,9 +182,11 @@ whisper_attack/
   attack.py        target tokens, batched PGD attack, transcription
   run.py           attack sweep and evaluation
   plots.py         figures
+  videos.py        listening videos (spectrogram and sound) for the README
 kaggle/            notebook used for the published run, and its generator
 results/           metrics.json (settings and summaries), attacks.csv (every clip), audio samples, run log
 docs/figures/      figures in this README
+docs/videos/       listening videos, also embedded above
 ```
 
 ## References
