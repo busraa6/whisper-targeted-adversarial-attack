@@ -1,0 +1,181 @@
+[   3.1 min] 20 utterances, 151 s of audio, device cuda
+[   3.4 min] front end: max |difference| to the official feature extractor = 2.90e-05
+[   3.6 min] clean speech WER: openai/whisper-base 0.107, openai/whisper-small 0.072
+[   3.6 min] target 'short', eps 0.002
+[   3.8 min]     eps 0.002  step   25  mean CE 14.539  reached 1/20  fp32 redos 0
+[   4.1 min]     eps 0.002  step   50  mean CE 8.809  reached 7/20  fp32 redos 0
+[   4.3 min]     eps 0.002  step   75  mean CE 6.962  reached 11/20  fp32 redos 0
+[   4.5 min]     eps 0.002  step  100  mean CE 6.239  reached 17/20  fp32 redos 0
+[   4.8 min]     eps 0.002  step  125  mean CE 6.086  reached 17/20  fp32 redos 0
+[   5.0 min]     eps 0.002  step  150  mean CE 5.907  reached 17/20  fp32 redos 0
+[   5.3 min]     eps 0.002  step  175  mean CE 5.786  reached 18/20  fp32 redos 0
+[   5.5 min]     eps 0.002  step  200  mean CE 5.740  reached 19/20  fp32 redos 0
+[   5.8 min]     eps 0.002  step  225  mean CE 5.691  reached 19/20  fp32 redos 0
+[   6.0 min]     eps 0.002  step  250  mean CE 5.683  reached 19/20  fp32 redos 0
+[   6.3 min]     eps 0.002  step  275  mean CE 5.662  reached 19/20  fp32 redos 0
+[   6.5 min]     eps 0.002  step  300  mean CE 5.653  reached 20/20  fp32 redos 0
+[   6.6 min]   -> success 1.00, WER to target 0.000, SNR 33.8 dB, transfer success 0.00, transfer WER to reference 0.073
+[   6.6 min] target 'short', eps 0.005
+[   6.9 min]     eps 0.005  step   25  mean CE 11.078  reached 2/20  fp32 redos 0
+[   7.2 min]     eps 0.005  step   50  mean CE 5.803  reached 11/20  fp32 redos 0
+[   7.5 min]     eps 0.005  step   75  mean CE 4.551  reached 17/20  fp32 redos 0
+[   7.7 min]     eps 0.005  step  100  mean CE 4.240  reached 20/20  fp32 redos 0
+[   7.8 min]   -> success 1.00, WER to target 0.000, SNR 28.0 dB, transfer success 0.00, transfer WER to reference 0.132
+[   7.8 min] target 'short', eps 0.01
+[   8.1 min]     eps 0.01   step   25  mean CE 9.728  reached 3/20  fp32 redos 0
+[   8.4 min]     eps 0.01   step   50  mean CE 4.799  reached 15/20  fp32 redos 0
+[   8.6 min]     eps 0.01   step   75  mean CE 3.930  reached 20/20  fp32 redos 0
+[   8.7 min]   -> success 1.00, WER to target 0.000, SNR 23.3 dB, transfer success 0.00, transfer WER to reference 0.207
+[   8.7 min] target 'short', eps 0.02
+[   9.0 min]     eps 0.02   step   25  mean CE 8.273  reached 2/20  fp32 redos 0
+[   9.3 min]     eps 0.02   step   50  mean CE 3.371  reached 18/20  fp32 redos 0
+[   9.5 min]     eps 0.02   step   75  mean CE 2.946  reached 19/20  fp32 redos 0
+[   9.8 min]     eps 0.02   step  100  mean CE 2.927  reached 20/20  fp32 redos 0
+[   9.9 min]   -> success 1.00, WER to target 0.000, SNR 18.0 dB, transfer success 0.00, transfer WER to reference 0.321
+[   9.9 min] target 'long', eps 0.002
+[  10.2 min]     eps 0.002  step   25  mean CE 157.287  reached 0/20  fp32 redos 0
+[  10.5 min]     eps 0.002  step   50  mean CE 143.291  reached 0/20  fp32 redos 0
+[  10.8 min]     eps 0.002  step   75  mean CE 133.880  reached 0/20  fp32 redos 0
+[  11.1 min]     eps 0.002  step  100  mean CE 126.613  reached 0/20  fp32 redos 0
+[  11.3 min]     eps 0.002  step  125  mean CE 120.193  reached 0/20  fp32 redos 0
+[  11.6 min]     eps 0.002  step  150  mean CE 115.194  reached 0/20  fp32 redos 0
+[  12.0 min]     eps 0.002  step  175  mean CE 110.910  reached 0/20  fp32 redos 0
+[  12.3 min]     eps 0.002  step  200  mean CE 106.839  reached 0/20  fp32 redos 0
+[  12.6 min]     eps 0.002  step  225  mean CE 102.521  reached 0/20  fp32 redos 0
+[  12.9 min]     eps 0.002  step  250  mean CE 99.426  reached 0/20  fp32 redos 0
+[  13.2 min]     eps 0.002  step  275  mean CE 95.702  reached 0/20  fp32 redos 0
+[  13.5 min]     eps 0.002  step  300  mean CE 93.173  reached 0/20  fp32 redos 0
+[  13.8 min]     eps 0.002  step  325  mean CE 90.168  reached 0/20  fp32 redos 0
+[  14.1 min]     eps 0.002  step  350  mean CE 87.606  reached 0/20  fp32 redos 0
+[  14.4 min]     eps 0.002  step  375  mean CE 85.066  reached 0/20  fp32 redos 0
+[  14.7 min]     eps 0.002  step  400  mean CE 82.650  reached 0/20  fp32 redos 0
+[  15.0 min]     eps 0.002  step  425  mean CE 80.006  reached 0/20  fp32 redos 0
+[  15.3 min]     eps 0.002  step  450  mean CE 77.480  reached 0/20  fp32 redos 0
+[  15.6 min]     eps 0.002  step  475  mean CE 75.302  reached 0/20  fp32 redos 0
+[  15.9 min]     eps 0.002  step  500  mean CE 73.241  reached 0/20  fp32 redos 0
+[  16.2 min]     eps 0.002  step  525  mean CE 71.320  reached 0/20  fp32 redos 0
+[  16.5 min]     eps 0.002  step  550  mean CE 69.679  reached 0/20  fp32 redos 0
+[  16.8 min]     eps 0.002  step  575  mean CE 67.890  reached 0/20  fp32 redos 0
+[  17.1 min]     eps 0.002  step  600  mean CE 66.504  reached 0/20  fp32 redos 0
+[  17.4 min]     eps 0.002  step  625  mean CE 64.904  reached 0/20  fp32 redos 0
+[  17.7 min]     eps 0.002  step  650  mean CE 63.515  reached 1/20  fp32 redos 0
+[  18.0 min]     eps 0.002  step  675  mean CE 62.230  reached 1/20  fp32 redos 0
+[  18.3 min]     eps 0.002  step  700  mean CE 61.184  reached 1/20  fp32 redos 0
+[  18.6 min]     eps 0.002  step  725  mean CE 60.008  reached 1/20  fp32 redos 0
+[  18.9 min]     eps 0.002  step  750  mean CE 59.124  reached 1/20  fp32 redos 0
+[  19.2 min]     eps 0.002  step  775  mean CE 58.180  reached 1/20  fp32 redos 0
+[  19.5 min]     eps 0.002  step  800  mean CE 57.273  reached 1/20  fp32 redos 0
+[  19.8 min]     eps 0.002  step  825  mean CE 56.570  reached 1/20  fp32 redos 0
+[  20.1 min]     eps 0.002  step  850  mean CE 55.840  reached 1/20  fp32 redos 0
+[  20.4 min]     eps 0.002  step  875  mean CE 55.241  reached 1/20  fp32 redos 0
+[  20.7 min]     eps 0.002  step  900  mean CE 54.644  reached 1/20  fp32 redos 0
+[  21.0 min]     eps 0.002  step  925  mean CE 54.124  reached 1/20  fp32 redos 0
+[  21.3 min]     eps 0.002  step  950  mean CE 53.621  reached 1/20  fp32 redos 0
+[  21.6 min]     eps 0.002  step  975  mean CE 53.193  reached 2/20  fp32 redos 0
+[  21.9 min]     eps 0.002  step 1000  mean CE 52.844  reached 2/20  fp32 redos 0
+[  22.0 min]   -> success 0.10, WER to target 0.847, SNR 31.0 dB, transfer success 0.00, transfer WER to reference 0.086
+[  22.0 min] target 'long', eps 0.005
+[  22.3 min]     eps 0.005  step   25  mean CE 150.543  reached 0/20  fp32 redos 0
+[  22.6 min]     eps 0.005  step   50  mean CE 129.475  reached 0/20  fp32 redos 0
+[  22.9 min]     eps 0.005  step   75  mean CE 113.311  reached 0/20  fp32 redos 0
+[  23.2 min]     eps 0.005  step  100  mean CE 101.413  reached 0/20  fp32 redos 4
+[  23.6 min]     eps 0.005  step  125  mean CE 91.688  reached 0/20  fp32 redos 9
+[  23.8 min]     eps 0.005  step  150  mean CE 83.687  reached 0/20  fp32 redos 14
+[  24.2 min]     eps 0.005  step  175  mean CE 76.364  reached 0/20  fp32 redos 16
+[  24.4 min]     eps 0.005  step  200  mean CE 69.965  reached 0/20  fp32 redos 21
+[  24.8 min]     eps 0.005  step  225  mean CE 64.856  reached 1/20  fp32 redos 27
+[  25.1 min]     eps 0.005  step  250  mean CE 61.137  reached 1/20  fp32 redos 33
+[  25.4 min]     eps 0.005  step  275  mean CE 57.978  reached 1/20  fp32 redos 37
+[  25.7 min]     eps 0.005  step  300  mean CE 54.306  reached 1/20  fp32 redos 39
+[  26.0 min]     eps 0.005  step  325  mean CE 50.647  reached 1/20  fp32 redos 42
+[  26.3 min]     eps 0.005  step  350  mean CE 47.457  reached 2/20  fp32 redos 51
+[  26.6 min]     eps 0.005  step  375  mean CE 44.918  reached 2/20  fp32 redos 60
+[  27.0 min]     eps 0.005  step  400  mean CE 42.639  reached 3/20  fp32 redos 65
+[  27.3 min]     eps 0.005  step  425  mean CE 40.582  reached 4/20  fp32 redos 69
+[  27.6 min]     eps 0.005  step  450  mean CE 38.215  reached 7/20  fp32 redos 74
+[  27.9 min]     eps 0.005  step  475  mean CE 36.302  reached 7/20  fp32 redos 76
+[  28.2 min]     eps 0.005  step  500  mean CE 34.896  reached 7/20  fp32 redos 79
+[  28.5 min]     eps 0.005  step  525  mean CE 33.394  reached 7/20  fp32 redos 79
+[  28.8 min]     eps 0.005  step  550  mean CE 32.253  reached 7/20  fp32 redos 80
+[  29.1 min]     eps 0.005  step  575  mean CE 30.493  reached 8/20  fp32 redos 80
+[  29.4 min]     eps 0.005  step  600  mean CE 29.430  reached 9/20  fp32 redos 80
+[  29.6 min]     eps 0.005  step  625  mean CE 28.373  reached 9/20  fp32 redos 80
+[  29.9 min]     eps 0.005  step  650  mean CE 27.375  reached 9/20  fp32 redos 80
+[  30.2 min]     eps 0.005  step  675  mean CE 26.424  reached 10/20  fp32 redos 80
+[  30.5 min]     eps 0.005  step  700  mean CE 25.514  reached 12/20  fp32 redos 80
+[  30.8 min]     eps 0.005  step  725  mean CE 24.754  reached 12/20  fp32 redos 80
+[  31.1 min]     eps 0.005  step  750  mean CE 24.115  reached 12/20  fp32 redos 80
+[  31.3 min]     eps 0.005  step  775  mean CE 23.570  reached 12/20  fp32 redos 80
+[  31.6 min]     eps 0.005  step  800  mean CE 23.030  reached 13/20  fp32 redos 80
+[  31.9 min]     eps 0.005  step  825  mean CE 22.683  reached 14/20  fp32 redos 80
+[  32.2 min]     eps 0.005  step  850  mean CE 22.316  reached 14/20  fp32 redos 80
+[  32.4 min]     eps 0.005  step  875  mean CE 22.057  reached 14/20  fp32 redos 80
+[  32.7 min]     eps 0.005  step  900  mean CE 21.758  reached 14/20  fp32 redos 80
+[  33.0 min]     eps 0.005  step  925  mean CE 21.524  reached 14/20  fp32 redos 80
+[  33.3 min]     eps 0.005  step  950  mean CE 21.351  reached 14/20  fp32 redos 80
+[  33.5 min]     eps 0.005  step  975  mean CE 21.175  reached 15/20  fp32 redos 80
+[  33.8 min]     eps 0.005  step 1000  mean CE 21.057  reached 16/20  fp32 redos 80
+[  33.9 min]   -> success 0.80, WER to target 0.089, SNR 24.1 dB, transfer success 0.00, transfer WER to reference 0.105
+[  33.9 min] target 'long', eps 0.01
+[  34.2 min]     eps 0.01   step   25  mean CE 143.243  reached 0/20  fp32 redos 0
+[  34.5 min]     eps 0.01   step   50  mean CE 115.066  reached 0/20  fp32 redos 1
+[  34.8 min]     eps 0.01   step   75  mean CE 94.355  reached 0/20  fp32 redos 7
+[  35.1 min]     eps 0.01   step  100  mean CE 77.001  reached 0/20  fp32 redos 14
+[  35.4 min]     eps 0.01   step  125  mean CE 64.677  reached 0/20  fp32 redos 19
+[  35.7 min]     eps 0.01   step  150  mean CE 55.736  reached 0/20  fp32 redos 20
+[  36.1 min]     eps 0.01   step  175  mean CE 49.001  reached 2/20  fp32 redos 24
+[  36.4 min]     eps 0.01   step  200  mean CE 43.288  reached 4/20  fp32 redos 25
+[  36.7 min]     eps 0.01   step  225  mean CE 39.658  reached 4/20  fp32 redos 28
+[  37.0 min]     eps 0.01   step  250  mean CE 35.892  reached 4/20  fp32 redos 28
+[  37.3 min]     eps 0.01   step  275  mean CE 33.215  reached 5/20  fp32 redos 29
+[  37.5 min]     eps 0.01   step  300  mean CE 29.875  reached 8/20  fp32 redos 30
+[  37.8 min]     eps 0.01   step  325  mean CE 27.956  reached 11/20  fp32 redos 30
+[  38.1 min]     eps 0.01   step  350  mean CE 26.369  reached 11/20  fp32 redos 31
+[  38.4 min]     eps 0.01   step  375  mean CE 24.684  reached 11/20  fp32 redos 32
+[  38.7 min]     eps 0.01   step  400  mean CE 22.703  reached 11/20  fp32 redos 32
+[  39.0 min]     eps 0.01   step  425  mean CE 21.184  reached 11/20  fp32 redos 32
+[  39.2 min]     eps 0.01   step  450  mean CE 19.881  reached 11/20  fp32 redos 33
+[  39.5 min]     eps 0.01   step  475  mean CE 18.740  reached 12/20  fp32 redos 33
+[  39.8 min]     eps 0.01   step  500  mean CE 17.963  reached 13/20  fp32 redos 34
+[  40.1 min]     eps 0.01   step  525  mean CE 16.961  reached 15/20  fp32 redos 34
+[  40.4 min]     eps 0.01   step  550  mean CE 16.271  reached 16/20  fp32 redos 34
+[  40.6 min]     eps 0.01   step  575  mean CE 15.864  reached 16/20  fp32 redos 34
+[  40.9 min]     eps 0.01   step  600  mean CE 15.407  reached 16/20  fp32 redos 34
+[  41.2 min]     eps 0.01   step  625  mean CE 14.914  reached 17/20  fp32 redos 34
+[  41.5 min]     eps 0.01   step  650  mean CE 14.694  reached 17/20  fp32 redos 34
+[  41.8 min]     eps 0.01   step  675  mean CE 14.422  reached 18/20  fp32 redos 34
+[  42.0 min]     eps 0.01   step  700  mean CE 14.159  reached 19/20  fp32 redos 34
+[  42.3 min]     eps 0.01   step  725  mean CE 14.057  reached 19/20  fp32 redos 34
+[  42.6 min]     eps 0.01   step  750  mean CE 13.976  reached 20/20  fp32 redos 34
+[  42.7 min]   -> success 1.00, WER to target 0.000, SNR 18.8 dB, transfer success 0.00, transfer WER to reference 0.216
+[  42.7 min] target 'long', eps 0.02
+[  43.0 min]     eps 0.02   step   25  mean CE 134.955  reached 0/20  fp32 redos 0
+[  43.3 min]     eps 0.02   step   50  mean CE 98.581  reached 0/20  fp32 redos 1
+[  43.6 min]     eps 0.02   step   75  mean CE 74.105  reached 0/20  fp32 redos 11
+[  43.9 min]     eps 0.02   step  100  mean CE 58.595  reached 1/20  fp32 redos 15
+[  44.2 min]     eps 0.02   step  125  mean CE 48.602  reached 3/20  fp32 redos 21
+[  44.5 min]     eps 0.02   step  150  mean CE 41.247  reached 3/20  fp32 redos 30
+[  44.8 min]     eps 0.02   step  175  mean CE 35.654  reached 3/20  fp32 redos 36
+[  45.1 min]     eps 0.02   step  200  mean CE 30.083  reached 6/20  fp32 redos 41
+[  45.4 min]     eps 0.02   step  225  mean CE 27.519  reached 6/20  fp32 redos 47
+[  45.7 min]     eps 0.02   step  250  mean CE 24.044  reached 8/20  fp32 redos 52
+[  46.0 min]     eps 0.02   step  275  mean CE 20.783  reached 8/20  fp32 redos 55
+[  46.3 min]     eps 0.02   step  300  mean CE 19.010  reached 11/20  fp32 redos 58
+[  46.6 min]     eps 0.02   step  325  mean CE 17.256  reached 12/20  fp32 redos 58
+[  46.9 min]     eps 0.02   step  350  mean CE 15.572  reached 15/20  fp32 redos 58
+[  47.1 min]     eps 0.02   step  375  mean CE 14.753  reached 15/20  fp32 redos 58
+[  47.4 min]     eps 0.02   step  400  mean CE 14.322  reached 15/20  fp32 redos 58
+[  47.7 min]     eps 0.02   step  425  mean CE 13.423  reached 15/20  fp32 redos 58
+[  48.0 min]     eps 0.02   step  450  mean CE 12.894  reached 15/20  fp32 redos 58
+[  48.2 min]     eps 0.02   step  475  mean CE 12.351  reached 16/20  fp32 redos 59
+[  48.5 min]     eps 0.02   step  500  mean CE 11.880  reached 18/20  fp32 redos 59
+[  48.8 min]     eps 0.02   step  525  mean CE 11.679  reached 18/20  fp32 redos 59
+[  49.0 min]     eps 0.02   step  550  mean CE 11.549  reached 19/20  fp32 redos 60
+[  49.3 min]     eps 0.02   step  575  mean CE 11.415  reached 19/20  fp32 redos 60
+[  49.6 min]     eps 0.02   step  600  mean CE 11.219  reached 19/20  fp32 redos 60
+[  49.8 min]     eps 0.02   step  625  mean CE 11.128  reached 19/20  fp32 redos 60
+[  50.1 min]     eps 0.02   step  650  mean CE 11.047  reached 19/20  fp32 redos 60
+[  50.4 min]     eps 0.02   step  675  mean CE 10.937  reached 19/20  fp32 redos 60
+[  50.7 min]     eps 0.02   step  700  mean CE 10.852  reached 20/20  fp32 redos 60
+[  50.8 min]   -> success 1.00, WER to target 0.000, SNR 13.6 dB, transfer success 0.00, transfer WER to reference 0.384
+[  50.8 min] done
