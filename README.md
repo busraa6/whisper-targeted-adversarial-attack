@@ -5,10 +5,8 @@ speech recognizer transcribes a sentence chosen by the attacker instead of what 
 raw waveform through a differentiable copy of Whisper's own log-mel front end, and success is measured with the
 standard Hugging Face pipeline after the adversarial audio is saved as an ordinary 16-bit WAV file.
 
-- Original project: spring 2025, YZV 495E term project, Istanbul Technical University.
-- Rebuilt: December 2026. The rebuild turns the notebook into a small package, replaces the attack with projected
-  gradient descent under an L-infinity bound, and evaluates it on 20 utterances, two target sentences and four
-  perturbation bounds.
+- Term project of YZV 495E, Istanbul Technical University (spring 2025); this version dates from December
+  2026.
 
 ## Result in one paragraph
 
@@ -146,16 +144,6 @@ with the LibriSpeech transcript and both models' transcripts of the original aud
   larger bounds; a psychoacoustic loss would be needed to hide it below the speech.
 - One target model, 20 utterances and one seed.
 
-## Changes from the original project
-
-| Original (spring 2025) | Rebuild (December 2026) |
-|---|---|
-| Single notebook | Package `whisper_attack` with separate audio, attack, run and plotting modules |
-| Mel spectrogram computed with torchaudio | Differentiable copy of Whisper's own log-mel front end, checked against the official feature extractor |
-| Adam on the perturbation with extra smoothness terms | L-infinity projected gradient descent with a fixed bound per run |
-| 5 utterances, one target, similarity score | 20 utterances, two targets, four bounds, exact-match success |
-| | SNR and dB_x for every clip, transfer test on whisper-small, audio samples |
-
 ## Reproduce
 
 The full run takes about 51 minutes on a Kaggle T4 GPU, including the LibriSpeech download.
@@ -199,7 +187,7 @@ docs/videos/       listening videos, also embedded above
 ## Author
 
 [Büşra Şahin](https://github.com/busraa6). The original project was an individual term project for YZV 495E at
-Istanbul Technical University (spring 2025); the rebuild was done in December 2026.
+Istanbul Technical University (spring 2025); this version dates from December 2026.
 
 ## License
 
